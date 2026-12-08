@@ -31,6 +31,9 @@
             box-shadow: 0 2px 6px rgba(0,0,0,0.15);
             font-size: 11px; line-height: 1.8;
         }
+        @media (max-width: 768px) {
+            #legend { display: none; }
+        }
         .legend-item { display: flex; align-items: center; gap: 6px; }
         .legend-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
 
@@ -1245,7 +1248,10 @@ function useGPS() {
 
 // 地図をクリック（タップ）したときも同様にルート計算を開始する
 // e.latlng = クリックした地点の緯度・経度
-map.on('click', e => calculateRoute(e.latlng.lat, e.latlng.lng));
+map.on('click', e => {
+    fetchWeather(e.latlng.lat, e.latlng.lng);
+    calculateRoute(e.latlng.lat, e.latlng.lng);
+});
 
 // ═══════════════════════════════════════════════════════
 // 【メインルート計算】
