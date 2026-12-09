@@ -35,22 +35,22 @@
             #legend { display: none; }
 
             /* スマホ：全体的に文字を大きく */
-            #status-area { font-size: 15px; }
-            .result-box { font-size: 16px; }
-            #result-box span#dest-name { font-size: 18px !important; }
-            #rest-info { font-size: 15px; }
+            #status-area { font-size: 17px; }
+            .result-box { font-size: 17px; line-height: 2.0; }
+            #result-box span#dest-name { font-size: 20px !important; }
+            #rest-info { font-size: 16px; }
 
-            #top-panel { max-width: 90vw; padding: 12px 14px; }
+            #top-panel { max-width: 92vw; padding: 14px 16px; }
 
-            #weather-banner { font-size: 15px; padding: 12px 15px; }
-            #weather-box { font-size: 15px; }
-            #weather-box .temp { font-size: 24px; }
+            #weather-banner { font-size: 16px; padding: 12px 15px; }
+            #weather-box { font-size: 16px; }
+            #weather-box .temp { font-size: 26px; }
 
-            .btn-main { font-size: 20px; padding: 20px; }
-            .btn-toggle-others { font-size: 16px; }
-            .btn-sub { font-size: 17px; padding: 14px; }
+            .btn-main { font-size: 22px; padding: 22px; }
+            .btn-toggle-others { font-size: 17px; }
+            .btn-sub { font-size: 18px; padding: 15px; }
 
-            #loading-box { font-size: 17px; }
+            #loading-box { font-size: 18px; }
         }
         .legend-item { display: flex; align-items: center; gap: 6px; }
         .legend-dot { width: 12px; height: 12px; border-radius: 50%; flex-shrink: 0; }
@@ -134,7 +134,7 @@
         #weather-box {
             display: none;
             position: absolute; top: 10px; right: 10px;
-            z-index: 3000;
+            z-index: 1000;
             background: rgba(255,255,255,0.95);
             padding: 8px 12px; border-radius: 8px;
             box-shadow: 0 2px 6px rgba(0,0,0,0.15);
@@ -161,8 +161,8 @@
     <div id="result-box" class="result-box">
         <b>最寄り避難所:</b><br>
         <span id="dest-name" style="font-size:15px; color:#2980b9; font-weight:bold;">-</span><br>
-        <b>距離:</b> <span id="dest-dist" style="font-weight:bold;">-</span>
-        &nbsp;&nbsp;<b>到着まで:</b> <span id="dest-time" style="font-weight:bold; color:#e67e22;">-</span>
+        <b>距離:</b> <span id="dest-dist" style="font-weight:bold;">-</span><br>
+        <b>到着まで:</b> <span id="dest-time" style="font-weight:bold; color:#e67e22;">-</span>
         <div id="rest-info">
             <span id="rest-text"></span>
         </div>
